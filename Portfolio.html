@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="Portfolio.css">
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Portfolio - Asim Khan</title>
+    
+  </head>
+  <body>
+    <!-- Navigation -->
+    <div class="navbar">
+      <h2>AsimProg</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="hire-btn" onclick="window.location.href='contact.html'">Hire Me</button>
+    </div>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+      <h1>My Creative Portfolio</h1>
+      <p>Explore my collection of web development projects, from responsive websites to complex web applications. Each project showcases my skills in modern technologies and creative problem-solving.</p>
+      <button class="hire-btn" onclick="window.location.href='contact.html'">Start a Project</button>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="app">Web Applications</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="mobile">Mobile Responsive</button>
+      <button class="filter-btn" data-filter="ui">UI/UX Design</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="projects-grid">
+      <!-- Featured Project -->
+      <div class="project-card featured-project" data-category="app">
+        <div class="project-image">
+          <div class="featured-badge">Featured</div>
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-Commerce Platform">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Full Stack Application</span>
+          <h3 class="project-title">Modern E-Commerce Platform</h3>
+          <p class="project-description">A complete e-commerce solution with real-time inventory management, payment gateway integration, admin dashboard, and customer analytics. Built with React, Node.js, and MongoDB.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">Stripe</span>
+            <span class="tech-tag">Redux</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-calendar'></i>
+              <span>Completed: Dec 2023</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-time'></i>
+              <span>Duration: 3 months</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 1 -->
+      <div class="project-card" data-category="web ecommerce">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fashion Store">
+        </div>
+        <div class="project-content">
+          <span class="project-category">E-Commerce</span>
+          <h3 class="project-title">Fashion E-Commerce Store</h3>
+          <p class="project-description">Responsive online clothing store with advanced filtering, wishlist, and size guide features. Implemented with Laravel and Vue.js for seamless user experience.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Laravel</span>
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">MySQL</span>
+            <span class="tech-tag">Tailwind CSS</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-heart'></i>
+              <span>98% Client Satisfaction</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-trending-up'></i>
+              <span>+40% Sales Increase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card" data-category="app">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Analytics Dashboard">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Web Application</span>
+          <h3 class="project-title">Business Analytics Dashboard</h3>
+          <p class="project-description">Real-time data visualization platform with interactive charts, KPI tracking, and custom reporting. Features role-based access and automated email reports.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">D3.js</span>
+            <span class="tech-tag">Express.js</span>
+            <span class="tech-tag">Socket.io</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-user'></i>
+              <span>500+ Active Users</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-data'></i>
+              <span>Processes 1M+ Data Points</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card" data-category="mobile ui">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fitness App">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Mobile Application</span>
+          <h3 class="project-title">Fitness Tracking App</h3>
+          <p class="project-description">Cross-platform fitness application with workout tracking, nutrition planning, and social features. Built with React Native and integrated with wearable devices.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React Native</span>
+            <span class="tech-tag">Firebase</span>
+            <span class="tech-tag">Redux</span>
+            <span class="tech-tag">HealthKit API</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-download'></i>
+              <span>10K+ Downloads</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-star'></i>
+              <span>4.8 App Store Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-category="web ui">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Finance Dashboard">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Finance Application</span>
+          <h3 class="project-title">Personal Finance Dashboard</h3>
+          <p class="project-description">Comprehensive financial management tool with budget tracking, investment monitoring, and expense categorization. Features bank API integration and data encryption.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Vue.js</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Plaid API</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-shield'></i>
+              <span>Bank-Level Security</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-sync'></i>
+              <span>Real-time Updates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card" data-category="web">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Travel Blog">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Travel Website</span>
+          <h3 class="project-title">Travel Experience Platform</h3>
+          <p class="project-description">Interactive travel blog with location-based content, booking integration, and community features. SEO optimized with fast loading times and mobile-first design.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Contentful</span>
+            <span class="tech-tag">Google Maps API</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-globe'></i>
+              <span>50K+ Monthly Visitors</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-search'></i>
+              <span>Top 3 Google Rankings</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="project-card" data-category="ecommerce">
+        <div class="project-image">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="#" class="project-link" title="Live Demo">
+                <i class='bx bx-link-external'></i>
+              </a>
+              <a href="#" class="project-link" title="View Code">
+                <i class='bx bxl-github'></i>
+              </a>
+            </div>
+          </div>
+          <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Food Delivery">
+        </div>
+        <div class="project-content">
+          <span class="project-category">Food Delivery</span>
+          <h3 class="project-title">Restaurant Delivery System</h3>
+          <p class="project-description">Complete food delivery platform with restaurant management, real-time order tracking, and driver allocation system. Features mobile apps for customers and drivers.</p>
+          <div class="project-tech">
+            <span class="tech-tag">React Native</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">WebSockets</span>
+          </div>
+          <div class="project-stats">
+            <div class="stat">
+              <i class='bx bx-restaurant'></i>
+              <span>200+ Partner Restaurants</span>
+            </div>
+            <div class="stat">
+              <i class='bx bx-rocket'></i>
+              <span>30-min Average Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h5 class="seprator">Client Testimonials</h5>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p class="testimonial-content">
+            "Asim transformed our outdated website into a modern, responsive platform that increased our conversions by 45%. His attention to detail and communication throughout the project were exceptional."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SD</div>
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <p>CEO, TechSolutions Inc.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-content">
+            "The e-commerce platform Asim built for us has been running flawlessly for 2 years. It handles thousands of daily transactions and the admin dashboard makes management incredibly easy."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MR</div>
+            <div class="author-info">
+              <h4>Michael Rodriguez</h4>
+              <p>Founder, UrbanStyle Fashion</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <p class="testimonial-content">
+            "Working with Asim was a pleasure. He delivered our analytics dashboard ahead of schedule and under budget. The system processes millions of data points daily without issues."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div class="author-info">
+              <h4>Amanda Chen</h4>
+              <p>CTO, DataInsight Corp</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="portfolio-cta">
+      <h2>Ready to Bring Your Idea to Life?</h2>
+      <p>Let's collaborate to create something amazing. Whether you need a website, web application, or custom solution, I'm here to help you achieve your goals.</p>
+      <div class="cta-buttons">
+        <button class="hire-btn" onclick="window.location.href='contact.html'">Start a Project</button>
+        <button class="btn-outline" onclick="window.location.href='contact.html#contact'">Schedule a Call</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="start">
+        <h3>Have a Project in Mind?</h3>
+        <p>
+          Let's discuss how we can work together to create something extraordinary.
+        </p>
+        <button onclick="window.location.href='contact.html'">Get In Touch</button>
+      </div>
+
+      <div class="cols">
+        <div class="about-col">
+          <h3>AsimProg.</h3>
+          <p>Creative FullStack Developer</p>
+        </div>
+        <div class="link-col">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="skills.html">Skills</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+        </div>
+
+        <div class="link-col">
+          <h4>Follow Me</h4>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">Dribbble</a>
+          <a href="#">Behance</a>
+        </div>
+
+        <div class="news-col">
+          <h4>Stay Updated</h4>
+          <p>Get notified about my latest projects and development insights.</p>
+
+          <form>
+            <input type="email" placeholder="Your Email Address" />
+            <button><i class="bx bxl-telegram"></i></button>
+          </form>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript for Portfolio -->
+    <script>
+      // Portfolio Filtering
+      document.addEventListener('DOMContentLoaded', function() {
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        
+        // Filter projects
+        filterButtons.forEach(button => {
+          button.addEventListener('click', () => {
+            // Remove active class from all buttons
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            // Add active class to clicked button
+            button.classList.add('active');
+            
+            const filterValue = button.getAttribute('data-filter');
+            
+            // Filter projects
+            projectCards.forEach(card => {
+              if (filterValue === 'all' || card.getAttribute('data-category').includes(filterValue)) {
+                card.style.display = 'block';
+                setTimeout(() => {
+                  card.style.opacity = '1';
+                  card.style.transform = 'translateY(0)';
+                }, 100);
+              } else {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                  card.style.display = 'none';
+                }, 300);
+              }
+            });
+          });
+        });
+        
+        // Add animation on scroll
+        const observerOptions = {
+          threshold: 0.1,
+          rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('animated');
+            }
+          });
+        }, observerOptions);
+        
+        // Observe project cards for animation
+        projectCards.forEach(card => {
+          observer.observe(card);
+        });
+        
+        // Mobile menu toggle (same as main site)
+        const menuToggle = document.createElement('div');
+        menuToggle.className = 'menu-toggle';
+        menuToggle.innerHTML = `
+          <span></span>
+          <span></span>
+          <span></span>
+        `;
+        
+        const navbar = document.querySelector('.navbar');
+        const navList = document.querySelector('.navbar ul');
+        
+        navbar.appendChild(menuToggle);
+        
+        menuToggle.addEventListener('click', () => {
+          navList.classList.toggle('active');
+          menuToggle.classList.toggle('active');
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.navbar ul li a').forEach(link => {
+          link.addEventListener('click', () => {
+            navList.classList.remove('active');
+            menuToggle.classList.remove('active');
+          });
+        });
+        
+        // Set active navigation
+        const currentPage = window.location.pathname.split('/').pop();
+        const navLinks = document.querySelectorAll('.navbar a');
+        
+        navLinks.forEach(link => {
+          if (link.getAttribute('href') === currentPage) {
+            link.classList.add('active');
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
